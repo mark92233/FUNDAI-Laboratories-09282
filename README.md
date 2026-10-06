@@ -12,3 +12,4 @@
 - Lab 3: Game AI Using Minimax with Alpha-Beta Pruning
 - Lab 4: Logic and Knowledge Representation Using Python
 - Lab 5: Design a Rule-Based Expert System
+- Lab 6: Naive Bayes Classifier from Scratch and with Scikit-learn
